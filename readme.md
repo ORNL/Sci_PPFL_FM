@@ -60,6 +60,7 @@ We are building a community around trustworthy, privacy-preserving federated lea
    [Link](https://arxiv.org/pdf/2603.19375)
 
 2. **Forgetting Only What Matters: Layer-Selective Unlearning toward Robust LLMs** <br>
+   R. Kumar, O. Kotevska, A. Polyzou <br>
    *The 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing*
 
 3. **SelfGrader: Stable Jailbreak Detection for Large Language Models using Token-Level Logits** <br>
@@ -68,9 +69,11 @@ We are building a community around trustworthy, privacy-preserving federated lea
    [Link](https://arxiv.org/pdf/2604.01473)
 
 4. **Privacy Foundations for Multi-Institutional Scientific Artificial Intelligence** <br>
+   O. Kotevska, N. D. Bastian, S. Jha, R. Ferreira da Silva, A. Bellet, R. Madduri, R. Hu, K. Kim <br>
    *5th Annual Workshop on Cyber Security in High Performance Computing, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)*
   
 5. **From Pilots to Production: Lessons in Cross-Institutional Federated Training and AI for Science**  
+   O. Kotevska, M. Carlson, Y. Gao, F. Jeanson, Y. Li, W. Lindskog, M. Naseri, M. Ryu, S. Tyagi, J. Watkins, F. Wang, R. Madduri, K. Kim <br>
    *4th Annual TPC Workshop: Building Open AI Infrastructure, Models, and Agentic Systems for Science, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)*
 
 6. **Majority Bit-Aware Watermarking for Large Language Models** <br>
