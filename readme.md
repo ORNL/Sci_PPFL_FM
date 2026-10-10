@@ -73,7 +73,7 @@ We are building a community around trustworthy, privacy-preserving federated lea
    *5th Annual Workshop on Cyber Security in High Performance Computing, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)*
   
 5. **From Pilots to Production: Lessons in Cross-Institutional Federated Training and AI for Science**  
-   O. Kotevska, M. Carlson, Y. Gao, F. Jeanson, Y. Li, W. Lindskog, M. Naseri, M. Ryu, S. Tyagi, J. Watkins, F. Wang, R. Madduri, K. Kim <br>
+   O. Kotevska, M. Carlson, Y. Gao, F. Jeanson, Y. Li, M. Naseri, M. Ryu, S. Tyagi, J. Watkins, F. Wang, R. Madduri, K. Kim <br>
    *4th Annual TPC Workshop: Building Open AI Infrastructure, Models, and Agentic Systems for Science, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)*
 
 6. **Majority Bit-Aware Watermarking for Large Language Models** <br>
