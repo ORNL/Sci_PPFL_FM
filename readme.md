@@ -107,7 +107,8 @@ We are building a community around trustworthy, privacy-preserving federated lea
    *The 6th Workshop on Machine Learning and Systems (EuroMLSys) co-located with EuroSys '26* <br>
    [Link](https://dl.acm.org/doi/abs/10.1145/3805621.3807639)
 
-6. **Energy-Efficiency Metrics for Privacy-Preserving Federated Learning with SmartNIC Server Acceleration**  
+6. **Energy–Performance Trade-offs in Privacy-Preserving Federated Learning on SmartNIC-Enabled HPC Systems**  
+   Olivera Kotevska, Nguyen Duc, Oscar Hernandez <br>
    *The Sixteenth International Workshop on Accelerators and Hybrid Emerging Systems co-located with 40th IEEE International Parallel and Distributed Processing Symposium* <br>
    [Link](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11652025)
 
