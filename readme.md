@@ -69,7 +69,7 @@ We are building a community around trustworthy, privacy-preserving federated lea
    [Link](https://arxiv.org/pdf/2604.01473)
 
 4. **Privacy Foundations for Multi-Institutional Scientific Artificial Intelligence** <br>
-   O. Kotevska, N. D. Bastian, S. Jha, R. Ferreira da Silva, A. Bellet, R. Madduri, R. Hu, K. Kim <br>
+   O. Kotevska, N. D. Bastian, S. K. Jha, R. Ferreira da Silva, A. Bellet, R. Madduri, R. Hu, K. Kim <br>
    *5th Annual Workshop on Cyber Security in High Performance Computing, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)*
   
 5. **From Pilots to Production: Lessons in Cross-Institutional Federated Training and AI for Science**  
