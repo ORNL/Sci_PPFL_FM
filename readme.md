@@ -54,60 +54,60 @@ We are building a community around trustworthy, privacy-preserving federated lea
 
 ## Accepted
 
-1. **Automated Membership Inference Attacks (MIA): Discovering MIA Signal Computations using Large Language Model (LLM) Agents** <br>
-   T. Tran, O. Kotevska, L. Xiong <br>
-   *Transactions on Machine Learning Research*<br>
-   [Link](https://arxiv.org/pdf/2603.19375)
-
-2. **Forgetting Only What Matters: Layer-Selective Unlearning toward Robust LLMs** <br>
+1. **Forgetting Only What Matters: Layer-Selective Unlearning toward Robust LLMs** <br>
    R. Kumar, O. Kotevska, A. Polyzou <br>
    *The 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing*
 
-3. **SelfGrader: Stable Jailbreak Detection for Large Language Models using Token-Level Logits** <br>
+2. **SelfGrader: Stable Jailbreak Detection for Large Language Models using Token-Level Logits** <br>
    Z. Zhang, R. Hu, O. Kotevska, J. Xu <br>
    *The 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing* <br>
    [Link](https://arxiv.org/pdf/2604.01473)
 
-4. **Privacy Foundations for Multi-Institutional Scientific Artificial Intelligence** <br>
+3. **Privacy Foundations for Multi-Institutional Scientific Artificial Intelligence** <br>
    O. Kotevska, N. D. Bastian, S. K. Jha, R. Ferreira da Silva, A. Bellet, R. Madduri, R. Hu, K. Kim <br>
    *5th Annual Workshop on Cyber Security in High Performance Computing, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)*
   
-5. **From Pilots to Production: Lessons in Cross-Institutional Federated Training and AI for Science**  
+4. **From Pilots to Production: Lessons in Cross-Institutional Federated Training and AI for Science**  
    O. Kotevska, M. Carlson, Y. Gao, F. Jeanson, Y. Li, M. Naseri, M. Ryu, S. Tyagi, J. Watkins, F. Wang, R. Madduri, K. Kim <br>
    *4th Annual TPC Workshop: Building Open AI Infrastructure, Models, and Agentic Systems for Science, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)*
 
-6. **Majority Bit-Aware Watermarking for Large Language Models** <br>
-   J. Xu, R. Hu, O. Kotevska, Z. Zhang <br>
+5. **Majority Bit-Aware Watermarking for Large Language Models** <br>
+   J. Xu, R. Hu, Z. Zhang, O. Kotevska <br>
    *The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)*
 
 ## Published
 
-1. **IntraShuffler: A Privacy Preserving Framework for Heterogeneous DP Federated Learning**  
+1. **Automated Membership Inference Attacks (MIA): Discovering MIA Signal Computations using Large Language Model (LLM) Agents** <br>
+   T. Tran, O. Kotevska, L. Xiong <br>
+   *Transactions on Machine Learning Research* <br>
+   [Link](https://arxiv.org/pdf/2603.19375)
+
+2. **IntraShuffler: A Privacy Preserving Framework for Heterogeneous DP Federated Learning**  
    F. F. Riya, O. Kotevska, J. S. Sun <br>
    *40th Annual IFIP WG 11.3 Conference on Data and Applications Security and Privacy (DBSec 2026)* <br>
    [Link](https://link.springer.com/chapter/10.1007/978-3-032-33260-8_3)
 
-2. **XMark: Reliable Multi-Bit Watermarking for LLM-Generated Texts**  
+3. **XMark: Reliable Multi-Bit Watermarking for LLM-Generated Texts**  
    J. Xu, R. Hu, O. Kotevska, Z. Zhang <br>
    *The 64th Annual Meeting of the Association for Computational Linguistics (ACL 2026)* <br>
    [Link](https://aclanthology.org/2026.acl-long.672.pdf) | [Code](https://github.com/JiiahaoXU/XMark)
 
-3. **Traceable Black-box Watermarks for Federated Learning**  
+4. **Traceable Black-box Watermarks for Federated Learning**  
    J. Xu, R. Hu, O. Kotevska, Z. Zhang <br>
    *The Fourteenth International Conference on Learning Representations (ICLR) 2026*  <br>
    [Link](https://arxiv.org/pdf/2505.13651) | [Code](https://github.com/JiiahaoXU/TraMark)
 
-4. **Selective Amnesia using Contrastive Subnet Erasure for Class Level Unlearning in Vision Models**  
+5. **Selective Amnesia using Contrastive Subnet Erasure for Class Level Unlearning in Vision Models**  
    V. Pramanik, M. Maliha, S. Jha, A. Velasquez, O. Kotevska, S. K. Jha <br>
    *The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2026* <br>
    [Link](https://openaccess.thecvf.com/content/CVPR2026/html/Pramanik_Selective_Amnesia_using_Contrastive_Subnet_Erasure_for_Class_Level_Unlearning_CVPR_2026_paper.html) | [Code](https://github.com/VishalPramanik/CSE)
    
-5. **Scalable Federated Learning for Scientific Foundation Models on Leadership-Class Systems**  
+6. **Scalable Federated Learning for Scientific Foundation Models on Leadership-Class Systems**  
    O. Kotevska, T. Nguyen, R. Ferreira da Silva, C. Engelmann, P. Balaprakash <br>
    *The 6th Workshop on Machine Learning and Systems (EuroMLSys) co-located with EuroSys '26* <br>
    [Link](https://dl.acm.org/doi/abs/10.1145/3805621.3807639)
 
-6. **Energy–Performance Trade-offs in Privacy-Preserving Federated Learning on SmartNIC-Enabled HPC Systems**  
+7. **Energy–Performance Trade-offs in Privacy-Preserving Federated Learning on SmartNIC-Enabled HPC Systems**  
    O. Kotevska, N. Duc, O. Hernandez <br>
    *The Sixteenth International Workshop on Accelerators and Hybrid Emerging Systems co-located with 40th IEEE International Parallel and Distributed Processing Symposium* <br>
    [Link](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11652025)
