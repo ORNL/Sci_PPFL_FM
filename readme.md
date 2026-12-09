@@ -30,6 +30,9 @@ PRESTO is an innovative framework designed to provide privacy recommendations an
 
 We are building a community around trustworthy, privacy-preserving federated learning for science, spanning secure model aggregation, data confidentiality, system scalability, and integration with research infrastructure.
 
+- Co-editor, [Frontiers Research Topic "Trustworthy Federated and Distributed Learning: Privacy, Robustness, and Deployment in Practice"](https://www.frontiersin.org/research-topics/88043/trustworthy-federated-and-distributed-learning-privacy-robustness-and-deployment-in-practice).
+- Lead Editor, [Springer *Evolving Systems* Special Issue "Verifiable and Composable Trust in Dynamically Evolving Federated and Distributed Learning Systems"](https://link.springer.com/collections/eacegdcddh), 2026.
+
 **Trustworthy Privacy-Preserved Federated Learning for Science** — a Birds-of-a-Feather session at the Trillion Parameter Consortium meeting (TPC26), held June 2, 2026 in Baltimore, Maryland, and organized with Argonne National Laboratory. The conversation continues beyond the session; researchers and practitioners working on federated learning across institutional boundaries are welcome to join.
 
 [Visit the community site](https://ornl.github.io/RealWorld_FL/)
@@ -48,7 +51,17 @@ We are building a community around trustworthy, privacy-preserving federated lea
 
 ## Under review
 
-1. **Accuracy is Not Enough: Poisoning Interpretability in Federated Learning via Color Skew** <br>
+1. **Cross-Facility LLM Pre-training on HPC: Elastic Aggregation, Data Leasing, and Queue-Aware Placement** <br>
+   Z. Palanciyan, T. van Osch, T. van der Wal, O. Kotevska, T. Kok <br>
+   *arXiv preprint* <br>
+   [Link](https://arxiv.org/abs/2610.03457)
+
+2. **Consilience: Conformally Calibrated Communication Control for Hidden-Profile Multi-Agent Reasoning** <br>
+   A. Babu, R. Kaur, V. Pramanik, O. Kotevska, N. D. Bastian, S. Jha, S. Raj, Y. Wu, S. K. Jha, A. Roy <br>
+   *arXiv preprint* <br>
+   [Link](https://arxiv.org/abs/2608.20564)
+
+3. **Accuracy is Not Enough: Poisoning Interpretability in Federated Learning via Color Skew** <br>
    F. F. Riya, S. Hoque, J. S. Sun, O. Kotevska <br>
    [Link](https://arxiv.org/pdf/2511.13535)
 
@@ -56,14 +69,28 @@ We are building a community around trustworthy, privacy-preserving federated lea
 
 1. **Privacy Foundations for Multi-Institutional Scientific Artificial Intelligence** <br>
    O. Kotevska, N. D. Bastian, S. K. Jha, R. Ferreira da Silva, A. Bellet, R. Madduri, R. Hu, K. Kim <br>
-   *5th Annual Workshop on Cyber Security in High Performance Computing, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)*
+   *5th Annual Workshop on Cyber Security in High Performance Computing, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)* <br>
+   [Link](https://arxiv.org/abs/2609.39787)
   
 2. **From Pilots to Production: Lessons in Cross-Institutional Federated Training and AI for Science**  
    O. Kotevska, M. Carlson, Y. Gao, F. Jeanson, Y. Li, M. Naseri, M. Ryu, S. Tyagi, J. Watkins, F. Wang, R. Madduri, K. Kim <br>
-   *4th Annual TPC Workshop: Building Open AI Infrastructure, Models, and Agentic Systems for Science, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)*
+   *4th Annual TPC Workshop: Building Open AI Infrastructure, Models, and Agentic Systems for Science, co-located with the International Conference for High Performance Computing, Networking, Storage and Analysis (SC'26)* <br>
+   [Link](https://arxiv.org/abs/2609.39803)
 
 3. **Majority Bit-Aware Watermarking for Large Language Models** <br>
    J. Xu, R. Hu, Z. Zhang, O. Kotevska <br>
+   *The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)*
+
+4. **When is It Worth Collaborating in Federated Learning?** <br>
+   M. Valli, O. Kotevska, A. Costan, L. Cudennec, G. Antoniu, C. Tedeschi <br>
+   *19th International Conference on Agents and Artificial Intelligence (ICAART 2027) (accepted)*
+
+5. **Harmless in Pieces, Harmful in Motion: Detecting Multi-Agent Jailbreaks** <br>
+   V. Pramanik, M. Maliha, O. Kotevska, N. D. Bastian, S. Jha, S. K. Jha <br>
+   *The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)*
+
+6. **Unified Resource-Grounded Coordination Protocol for Orchestrator-Free Heterogeneous Multi-Agent Systems** <br>
+   V. Pramanik, M. Maliha, O. Kotevska, A. Ramanathan, N. D. Bastian, S. Jha, S. K. Jha <br>
    *The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)*
 
 ## Published
@@ -157,3 +184,17 @@ We are building a community around trustworthy, privacy-preserving federated lea
     S. Tyagi, A. Cozma, O. Kotevska, F. Wang <br>
     *2025 International Conference for High Performance Computing, Networking, Storage and Analysis (SC'25), ExHedtAI: The Workshop on Extreme Heterogeneity and AI Convergence in HPC* <br>
     [Link](https://dl.acm.org/doi/pdf/10.1145/3731599.3767397) | [Code](https://github.com/at-aaims/OmniFed)
+
+19. **Dynamical Sketching for Enhanced Communication Efficiency in Federated Learning**
+    S. Afrose, O. Kotevska <br>
+    *IEEE International Conference on Artificial Intelligence (CAI 2025)* <br>
+    [Link](https://ieeexplore.ieee.org/document/11050545)
+
+20. **Assessing Membership Inference Attacks under Distribution Shifts**
+    Y. Shi, O. Kotevska, V. Reshniak, A. Sadovnik <br>
+    *IEEE International Conference on Big Data (BigData 2024)* <br>
+    [Link](https://doi.org/10.1109/bigdata62323.2024.10825580)
+
+21. **Privacy-Preserving Federated Learning with Frequency Estimation**
+    O. Kotevska, A. G. Kusne <br>
+    *NeurIPS 2023 Workshop on Federated Learning in the Age of Foundation Models*
